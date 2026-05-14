@@ -1,0 +1,26 @@
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# 项目生成文件
+*.log
+*.tmp
+backup/
+reports/
+docs/screenshots/
+
+# IDE相关
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# 系统文件
+.DS_Store
+Thumbs.db
